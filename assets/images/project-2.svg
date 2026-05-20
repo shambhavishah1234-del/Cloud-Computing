@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="100%" height="100%" fill="#fff3cd"/>
+  <rect x="30" y="30" width="740" height="390" rx="8" fill="#ffe8a1"/>
+  <text x="400" y="230" font-family="Arial, sans-serif" font-size="28" fill="#856404" text-anchor="middle">Project Image</text>
+</svg>
